@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Beantwoord enkele vragen en ontdek welke smartphone het best bij je past."
+    />
+    <title>Vragenlijst | Devora</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page page--questionnaire">
+    <a class="skip-link" href="#vragenlijst">Ga direct naar de vragenlijst</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html" aria-label="Devora, naar de startpagina">
+          <span class="brand__mark" aria-hidden="true">D</span>
+          <span class="brand__name">Devora</span>
+        </a>
+        <nav class="site-nav" aria-label="Hoofdnavigatie">
+          <a class="site-nav__link" href="index.html">Startpagina</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="vragenlijst" class="questionnaire-page">
+      <section class="questionnaire-intro" aria-labelledby="vragenlijst-heading">
+        <p class="eyebrow">Jouw persoonlijke advies</p>
+        <h1 id="vragenlijst-heading">Vind een smartphone die bij je past</h1>
+        <p>
+          Neem even de tijd voor deze vragen. Op basis van je antwoorden vergelijkt
+          Devora smartphones op meer dan alleen prijs of merk.
+        </p>
+      </section>
+
+      <section class="quiz-progress" aria-label="Voortgang van de vragenlijst">
+        <div class="progress-heading">
+          <p id="progress-label" aria-live="polite">Vragenlijst wordt geladen</p>
+          <p class="progress-help">Je kunt altijd terug naar een vorige vraag.</p>
+        </div>
+        <div
+          id="progress-track"
+          class="progress-track"
+          role="progressbar"
+          aria-labelledby="progress-label"
+          aria-valuemin="0"
+          aria-valuemax="30"
+          aria-valuenow="0"
+        >
+          <span id="progress-bar" class="progress-bar"></span>
+        </div>
+      </section>
+
+      <form id="quiz-form" class="quiz-form" novalidate>
+        <article id="question-card" class="question-card" aria-labelledby="question-title">
+          <p id="question-category" class="question-category">Even geduld</p>
+          <h2 id="question-title">Je vragenlijst wordt voorbereid</h2>
+          <p id="question-description" class="question-description">
+            De eerste vraag verschijnt hier meteen.
+          </p>
+
+          <fieldset class="question-fieldset">
+            <legend class="visually-hidden">Antwoordmogelijkheden</legend>
+            <div id="question-inputs" class="question-inputs"></div>
+          </fieldset>
+
+          <p
+            id="validation-message"
+            class="validation-message"
+            role="alert"
+            aria-live="assertive"
+            hidden
+          ></p>
+        </article>
+
+        <div class="quiz-actions" aria-label="Navigatie door de vragenlijst">
+          <button id="back-button" class="button button-secondary" type="button" disabled>
+            Terug
+          </button>
+          <button id="next-button" class="button button-primary" type="button">
+            Volgende
+          </button>
+        </div>
+      </form>
+
+      <p class="privacy-note">
+        Je antwoorden blijven alleen in deze browser bewaard om je resultaten te tonen.
+      </p>
+
+      <noscript>
+        <p class="noscript-message" role="alert">
+          Schakel JavaScript in om de Devora-vragenlijst te gebruiken.
+        </p>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <a class="brand" href="index.html" aria-label="Devora, naar de startpagina">
+          <span class="brand__mark" aria-hidden="true">D</span>
+          <span class="brand__name">Devora</span>
+        </a>
+        <p>
+          Jouw antwoorden blijven op dit apparaat bewaard.<br />
+          <a href="LICENSE">© Devora · CC BY-NC-SA 4.0</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="database.js" defer></script>
+    <script src="script.js" defer></script>
+  </body>
+</html>

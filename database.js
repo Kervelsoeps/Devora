@@ -1,0 +1,2190 @@
+/*
+ * DEVORA — lokale smartphonedatabase
+ *
+ * Dit bestand wordt vóór script.js geladen en gebruikt bewust `var` in plaats
+ * van een JavaScript-module. Daardoor is `smartphones` ook beschikbaar voor
+ * gewone scripts in de browser (bijvoorbeeld script.js en resultaten.html).
+ * Er is geen server, account of internetverbinding nodig.
+ *
+ * DE VOORBEELDEN
+ * De toestellen hieronder zijn testgegevens met afgeronde adviesprijzen in
+ * euro. Prijzen en specificaties veranderen in de praktijk, dus werk ze bij
+ * voordat je Devora als actuele koopgids gebruikt. Je mag alle voorbeelden
+ * verwijderen en `var smartphones = [];` laten staan: de rest van de site
+ * hoort daar netjes mee om te gaan.
+ *
+ * TOEGESTANE WAARDEN
+ * - id: unieke, kleine tekst zonder spaties, bijvoorbeeld "merk-model-2026".
+ * - brand en model: gewone, leesbare tekst voor de gebruiker.
+ * - imageUrl: optionele URL naar een foto van het toestel, bijvoorbeeld
+ *   "https://voorbeeld.nl/telefoon.jpg". Laat leeg zolang er geen foto is.
+ * - price: een positief geheel getal in euro's, zonder euroteken.
+ * - operatingSystem: precies "android" of "ios" (kleine letters).
+ * - Alle velden die een score zijn: een geheel getal van 1 t/m 10.
+ *   1-3 = beperkt / niet de sterke kant van dit toestel
+ *   4-6 = voldoende tot goed voor dagelijks gebruik
+ *   7-8 = erg goed
+ *   9-10 = uitmuntend binnen deze prijsklasse of categorie
+ * - storage: een lijst met beschikbare opslagvarianten in GB, bijvoorbeeld
+ *   [128, 256, 512]. Zet dus alleen getallen in deze lijst.
+ * - weight: gewicht in gram.
+ * - wirelessCharging en de waarden in connectivity: true of false.
+ * - waterResistance: bijvoorbeeld "IP68", "IP67" of "geen officiële IP-score".
+ *
+ * VEILIG OMGAAN MET ONTBREKENDE SPECIFICATIES
+ * Een nieuw toestel mag optionele velden missen als de specificatie onbekend
+ * is. Laat een onbekende score dan weg in plaats van te gokken. Het
+ * matching-script moet een ontbrekende score als onbekend/neutraal behandelen
+ * en nooit aannemen dat die 0 is. Gebruik `false` alleen wanneer je zeker weet
+ * dat een functie niet aanwezig is.
+ *
+ * EEN NIEUWE TELEFOON TOEVOEGEN
+ * 1. Kopieer een volledig object tussen de vierkante haken hieronder.
+ * 2. Geef het een nieuw id; ieder id mag maar één keer bestaan.
+ * 3. Vul de basisgegevens, `imageUrl` en de relevante scores in.
+ * 4. Plaats na ieder telefoonobject een komma, behalve na het laatste object.
+ * 5. Schrijf de uitleg voor bezoekers in `description`.
+ *
+ * MEERDERE TELEFOONS TOEVOEGEN
+ * Plaats gewoon meerdere objecten achter elkaar in de `smartphones`-lijst.
+ * Gebruik per toestel steeds dezelfde veldnamen. Extra, eigen specificaties
+ * mogen ook worden toegevoegd, bijvoorbeeld `headphoneJack: true`; zij hebben
+ * geen effect totdat script.js ze daadwerkelijk gebruikt.
+ */
+
+var smartphones = [
+  {
+    id: "iphone-17-pro-max",
+    brand: "Apple",
+    model: "iPhone 17 Pro Max",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJXYu3DP3DUncZyrhiViK83Dc-sqk6DgZ_9j4OWi-vw&s=10",
+    price: 1479,
+    operatingSystem: "ios",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 10,
+    battery: 10,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512, 1024, 2048],
+    updates: 10,
+    weight: 231,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 10,
+      video: 10,
+      zoom: 10,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.9,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Apple's ultieme iPhone voor wie maximale prestaties, een groot 120Hz-display, uitstekende camera's en lange batterijduur wil.",
+  },
+  {
+    id: "iphone-17-pro",
+    brand: "Apple",
+    model: "iPhone 17 Pro",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5GD9DkgmrPpa7AT9i75mvnz7KZsweqgUxx9wYBbymw&s=10",
+    price: 1329,
+    operatingSystem: "ios",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 10,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 10,
+    weight: 204,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 10,
+      video: 10,
+      zoom: 9,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een krachtig professioneel iPhone-model met een uitstekend camerasysteem, 120Hz OLED-display en zeer sterke prestaties.",
+  },
+  {
+    id: "iphone-air",
+    brand: "Apple",
+    model: "iPhone Air",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnCsQjsclWoMGOBOi7vbTFpV4DSnNgdcgKozKgcXKebA&s=10",
+    price: 1229,
+    operatingSystem: "ios",
+
+    performance: 10,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 10,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 10,
+    weight: 165,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 9,
+      zoom: 7,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.5,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een extreem dunne en lichte iPhone met een groot 120Hz-display en de krachtige A19 Pro-chip.",
+  },
+  {
+    id: "iphone-17",
+    brand: "Apple",
+    model: "iPhone 17",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-baLOMJ82jx90tDwJSWSFBTxAfqRCC7THZiIlqbFGGg&s=10",
+    price: 969,
+    operatingSystem: "ios",
+
+    performance: 9,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 9,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 10,
+    weight: 177,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 8,
+      video: 9,
+      zoom: 7,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een uitstekende allround iPhone met een helder 120Hz-display, sterke camera's en zeer goede prestaties.",
+  },
+  {
+    id: "iphone-17e",
+    brand: "Apple",
+    model: "iPhone 17e",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtpntsw9nVLZEr2nWQmdmrgIycn1zbBW6IplS7K_s_Ag&s=10",
+    price: 719,
+    operatingSystem: "ios",
+
+    performance: 9,
+    gaming: 8,
+    multitasking: 8,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 9,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 10,
+    weight: 169,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 7,
+      video: 8,
+      zoom: 6,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.1,
+      quality: 9,
+      refreshRate: 60,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een betaalbaarder iPhone-model met een moderne chip, goede batterijduur en alle belangrijke iOS-functies.",
+  },
+  {
+    id: "iphone-16-pro-max",
+    brand: "Apple",
+    model: "iPhone 16 Pro Max",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKImIgNDQVSN7ynI_fmZvnncLocRpQmSzN1TgpZpYvYg&s=10",
+    price: 1199,
+    operatingSystem: "ios",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 10,
+    battery: 10,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 10,
+    weight: 227,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 9,
+      video: 10,
+      zoom: 10,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.9,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een groot professioneel iPhone-model met titanium behuizing, zeer sterke prestaties en een uitstekend camerasysteem.",
+  },
+  {
+    id: "iphone-16-pro",
+    brand: "Apple",
+    model: "iPhone 16 Pro",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXWQiANgAN84_kanHRDI8HpKELxXbIZNMdvSuBNOOQAQ&s=10",
+    price: 1099,
+    operatingSystem: "ios",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 10,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [128, 256, 512, 1024],
+    updates: 10,
+    weight: 199,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 9,
+      video: 10,
+      zoom: 9,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compacte Pro-iPhone met een titanium design, 120Hz-display en zeer sterke camera- en videoprestaties.",
+  },
+  {
+    id: "iphone-16-plus",
+    brand: "Apple",
+    model: "iPhone 16 Plus",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF_OdXzTENB8bN4bGRXKdWOXW_WQJDDDoOcDC0XIJUog&s=10",
+    price: 969,
+    operatingSystem: "ios",
+
+    performance: 9,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 9,
+    battery: 10,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256],
+    updates: 10,
+    weight: 199,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 8,
+      video: 9,
+      zoom: 6,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 9,
+      refreshRate: 60,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een grote iPhone met sterke batterijduur, goede prestaties en een uitstekend OLED-display.",
+  },
+  {
+    id: "iphone-16",
+    brand: "Apple",
+    model: "iPhone 16",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVoow2P5_okkqyr5JxfQy1aL1D8RVJniv_swP7vXBIbA&s=10",
+    price: 869,
+    operatingSystem: "ios",
+
+    performance: 9,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 9,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256],
+    updates: 10,
+    weight: 170,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 8,
+      video: 9,
+      zoom: 6,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.1,
+      quality: 9,
+      refreshRate: 60,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een krachtige standaard-iPhone met moderne functies, een goede camera en een compacte behuizing.",
+  },
+  {
+    id: "iphone-15",
+    brand: "Apple",
+    model: "iPhone 15",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxnRN1qBzX_EHWz5bwYTJ7Vzwng-ETjb_WLoWsjt-fGQ&s=10",
+    price: 629,
+    operatingSystem: "ios",
+
+    performance: 8,
+    gaming: 8,
+    multitasking: 8,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 9,
+    battery: 8,
+    charging: 7,
+    wirelessCharging: true,
+    storage: [128, 256, 512],
+    updates: 9,
+    weight: 171,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 9,
+      zoom: 6,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.1,
+      quality: 9,
+      refreshRate: 60,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een nog steeds sterke iPhone met een uitstekende hoofdcamera, USB-C en een licht ontwerp.",
+  },
+  {
+    id: "iphone-15-plus",
+    brand: "Apple",
+    model: "iPhone 15 Plus",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg-l1zAiGjC8dFV7FMFuTxs1l_NfNGOq--OPx2Qvluxw&s=10",
+    price: 719,
+    operatingSystem: "ios",
+
+    performance: 8,
+    gaming: 8,
+    multitasking: 8,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 9,
+    battery: 10,
+    charging: 7,
+    wirelessCharging: true,
+    storage: [128, 256, 512],
+    updates: 9,
+    weight: 201,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 9,
+      zoom: 6,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 9,
+      refreshRate: 60,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een grote iPhone met uitstekende batterijduur, sterke prestaties en een helder OLED-display.",
+  },
+  {
+    id: "iphone-15-pro",
+    brand: "Apple",
+    model: "iPhone 15 Pro",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5KsJutl3V8qYMrY5wE8B5Zq5OI_lQVla1_fwYPKos_A&s=10",
+    price: 999,
+    operatingSystem: "ios",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 10,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256, 512, 1024],
+    updates: 10,
+    weight: 187,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 9,
+      video: 10,
+      zoom: 9,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.1,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een krachtige Pro-iPhone met titanium frame, 120Hz-display en uitstekende foto- en videoprestaties.",
+  },
+  {
+    id: "iphone-15-pro-max",
+    brand: "Apple",
+    model: "iPhone 15 Pro Max",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS80bIx2lOpQys4SG5vuuj0C6VhJygwLLBfbBDnB-tqWg&s=10",
+    price: 1199,
+    operatingSystem: "ios",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 10,
+    battery: 10,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 10,
+    weight: 221,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 9,
+      video: 10,
+      zoom: 10,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een grote Pro-iPhone met titanium design, sterke batterij en een uitstekende 5x telelens.",
+  },
+  {
+    id: "iphone-14",
+    brand: "Apple",
+    model: "iPhone 14",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCAJASMfsWsXw9-VhJ__Q8NFlmG69lhJcNqxLKwtyoLg&s=10",
+    price: 599,
+    operatingSystem: "ios",
+
+    performance: 8,
+    gaming: 8,
+    multitasking: 8,
+    simplicity: 9,
+    customisation: 7,
+    buildQuality: 9,
+    battery: 8,
+    charging: 7,
+    wirelessCharging: true,
+    storage: [128, 256, 512],
+    updates: 9,
+    weight: 172,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 7,
+      video: 8,
+      zoom: 5,
+      selfie: 7,
+    },
+
+    display: {
+      size: 6.1,
+      quality: 9,
+      refreshRate: 60,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: false,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een betrouwbare oudere iPhone met goede prestaties, een sterke camera en een compact OLED-display.",
+  },
+  {
+    id: "samsung-galaxy-s26-ultra",
+    brand: "Samsung",
+    model: "Galaxy S26 Ultra",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7u637S3Oeg_b-5VqKigAMY7VS6YtuofQhjmEa8F4ojA&s",
+    price: 1449,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 10,
+    charging: 10,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 10,
+    weight: 214,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 10,
+      video: 10,
+      zoom: 10,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.9,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Samsung's absolute topmodel met een 6,9-inch display, geavanceerd camerasysteem, S Pen en maximale prestaties.",
+  },
+
+  {
+    id: "samsung-galaxy-s26-plus",
+    brand: "Samsung",
+    model: "Galaxy S26+",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ZBxPyeRt8BNnTs_C2qlWsfOjxYqXoLvbxWCa9UEeYA&s=10",
+    price: 1409,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 10,
+    charging: 10,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 10,
+    weight: 190,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 9,
+      zoom: 9,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een groot premium toestel met een helder 6,7-inch display, sterke batterij en uitstekende prestaties.",
+  },
+
+  {
+    id: "samsung-galaxy-s26",
+    brand: "Samsung",
+    model: "Galaxy S26",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6Glnux_sGeZpFHA3DvJpZCpBuZwt7q8KT7tKaoTxOrQ&s=10",
+    price: 1199,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 9,
+    multitasking: 10,
+    simplicity: 8,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 10,
+    weight: 167,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 9,
+      zoom: 8,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compact vlaggenschip met krachtige prestaties, 120Hz-display en uitgebreide Galaxy AI-functies.",
+  },
+
+  {
+    id: "samsung-galaxy-s25-ultra",
+    brand: "Samsung",
+    model: "Galaxy S25 Ultra",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThiTUJeWfD79OOEseKEHwue0HnXQWtEGl7Ch2Cy3T1bQ&s=10",
+    price: 1449,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 10,
+    weight: 218,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 9,
+      video: 10,
+      zoom: 10,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.9,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een zeer compleet Android-vlaggenschip met S Pen, uitstekende camera's, veel zoom en topprestaties.",
+  },
+
+  {
+    id: "samsung-galaxy-s25-plus",
+    brand: "Samsung",
+    model: "Galaxy S25+",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFr3ZQI0YT6P2NNq1CTg0M7DXD3vLmqBVtRqSQkVAuCA&s",
+    price: 1149,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 10,
+    weight: 190,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 9,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een groot Galaxy-vlaggenschip met een helder 120Hz-display, sterke batterij en krachtige processor.",
+  },
+
+  {
+    id: "samsung-galaxy-s25-edge",
+    brand: "Samsung",
+    model: "Galaxy S25 Edge",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ073Gr0O6GdCflLS-8wRsMzm31h-g51KyQq4vTA1rIGA&s=10",
+    price: 1249,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 10,
+    weight: 163,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 9,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een extreem dun Galaxy-model van slechts 163 gram met een premium titanium frame en krachtige Snapdragon-chip.",
+  },
+
+  {
+    id: "samsung-galaxy-s25",
+    brand: "Samsung",
+    model: "Galaxy S25",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqhRF5_jHoMDS_qRdZBBLjG_qSXtV5As07xThrrgOxIw&s=10",
+    price: 899,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 9,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256, 512],
+    updates: 10,
+    weight: 162,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 8,
+      video: 9,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.2,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compact premium toestel met zeer sterke prestaties, 120Hz-display en veelzijdige camera's.",
+  },
+
+  {
+    id: "samsung-galaxy-s25-fe",
+    brand: "Samsung",
+    model: "Galaxy S25 FE",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR69dMbeRKsu2Lo8Jkt3OPIcbpTh_cjtOZvs_NoXcNA7Q&s=10",
+    price: 749,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 8,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [128, 256, 512],
+    updates: 10,
+    weight: 190,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 9,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een aantrekkelijker geprijsde Fan Edition met een groot 120Hz AMOLED-display en een veelzijdig camerasysteem.",
+  },
+
+  {
+    id: "samsung-galaxy-s24-ultra",
+    brand: "Samsung",
+    model: "Galaxy S24 Ultra",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm95jMinZsJ7E2p3k_mOs_KAWNBLjk3iJikW-4AC-Nzg&s=10",
+    price: 1199,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 10,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 10,
+    weight: 232,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 9,
+      video: 10,
+      zoom: 10,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.8,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een krachtig Ultra-model met ingebouwde S Pen, uitstekend camerasysteem en lange batterijduur.",
+  },
+
+  {
+    id: "samsung-galaxy-s24-plus",
+    brand: "Samsung",
+    model: "Galaxy S24+",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlk4s8mweqzjGutnalPPO4vk1clw1kItk2T_cefXtdXQ&s=10",
+    price: 999,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 9,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 10,
+    weight: 196,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 8,
+      video: 9,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een groot premium Galaxy-model met een uitstekend AMOLED-display, sterke prestaties en goede batterijduur.",
+  },
+
+  {
+    id: "samsung-galaxy-s24",
+    brand: "Samsung",
+    model: "Galaxy S24",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd2529cq-_Axvuc-ik5-rUUYko0ufRaQy0U3uojK8StA&s=10",
+    price: 899,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 8,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256],
+    updates: 10,
+    weight: 167,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 8,
+      video: 9,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.2,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compacte Galaxy met sterk AMOLED-display, goede camera's en zeer lange softwareondersteuning.",
+  },
+
+  {
+    id: "samsung-galaxy-s24-fe",
+    brand: "Samsung",
+    model: "Galaxy S24 FE",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQha4-uo8lHcv6EAQaENFf3Cu1k5dbWRBtPM5Dz5m3jWw&s=10",
+    price: 749,
+    operatingSystem: "android",
+
+    performance: 8,
+    gaming: 8,
+    multitasking: 9,
+    simplicity: 8,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256],
+    updates: 10,
+    weight: 213,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 8,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 9,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een betaalbaarder Fan Edition-model met groot AMOLED-display, 120Hz en een sterke allround camera.",
+  },
+
+  {
+    id: "samsung-galaxy-s23",
+    brand: "Samsung",
+    model: "Galaxy S23",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxTAc1JQ6nZjV1jgIVHS8XOmSOOpFVSGPzoDICDXAfBA&s=10",
+    price: 649,
+    operatingSystem: "android",
+
+    performance: 8,
+    gaming: 9,
+    multitasking: 8,
+    simplicity: 8,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 8,
+    charging: 7,
+    wirelessCharging: true,
+    storage: [128, 256],
+    updates: 9,
+    weight: 168,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 9,
+      zoom: 7,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.1,
+      quality: 9,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compacte oudere flagship met zeer goede prestaties, een uitstekend display en een veelzijdige camera.",
+  },
+
+  {
+    id: "samsung-galaxy-s23-fe",
+    brand: "Samsung",
+    model: "Galaxy S23 FE",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLLcXitxUd_Cf9aaXLcgm5xlDETY0-rhLjJh8EhbuE4g&s",
+    price: 699,
+    operatingSystem: "android",
+
+    performance: 8,
+    gaming: 8,
+    multitasking: 8,
+    simplicity: 8,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256],
+    updates: 9,
+    weight: 209,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 7,
+      video: 8,
+      zoom: 7,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.4,
+      quality: 9,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een Fan Edition met een groot 120Hz-display, goede camera's en een aantrekkelijke prijs.",
+  },
+
+  {
+    id: "samsung-galaxy-z-fold8",
+    brand: "Samsung",
+    model: "Galaxy Z Fold8",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_bc6kQR0hjomJCrD9hWdLz72ZiF9Ob1VyYJrDpH8gNA&s=10",
+    price: 1999,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 10,
+    weight: 215,
+    waterResistance: "IP48",
+
+    camera: {
+      photo: 10,
+      night: 9,
+      video: 10,
+      zoom: 9,
+      selfie: 8,
+    },
+
+    display: {
+      size: 8.0,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een premium vouwbare smartphone die als telefoon en compacte tablet kan worden gebruikt.",
+  },
+
+  {
+    id: "samsung-galaxy-z-flip8",
+    brand: "Samsung",
+    model: "Galaxy Z Flip8",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHm1VwaoVOwAw8fBX77fu10mBa36Gi8L80_Md5B4A0hg&s=10",
+    price: 1199,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 10,
+    weight: 188,
+    waterResistance: "IP48",
+
+    camera: {
+      photo: 9,
+      night: 8,
+      video: 9,
+      zoom: 7,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.9,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een moderne flip-smartphone die compact opvouwt en een groot 120Hz-display biedt.",
+  },
+
+  {
+    id: "samsung-galaxy-z-fold7",
+    brand: "Samsung",
+    model: "Galaxy Z Fold7",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTCSrD_fbKVwayRguLsZQT6vCW2eIJXzNCmZr_ERDyag&s=10",
+    price: 2299,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 10,
+    weight: 215,
+    waterResistance: "IP48",
+
+    camera: {
+      photo: 10,
+      night: 9,
+      video: 10,
+      zoom: 9,
+      selfie: 8,
+    },
+
+    display: {
+      size: 8.0,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een zeer dunne foldable met 200MP-camera, groot flexibel display en krachtige multitaskingfuncties.",
+  },
+
+  {
+    id: "samsung-galaxy-z-flip7",
+    brand: "Samsung",
+    model: "Galaxy Z Flip7",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCwI8iIK1jV3D7Z0Kk8x9PT1In0Fu3dBrsLU5ZzU49bw&s=10",
+    price: 1199,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 10,
+    weight: 188,
+    waterResistance: "IP48",
+
+    camera: {
+      photo: 9,
+      night: 8,
+      video: 9,
+      zoom: 7,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.9,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een stijlvolle flip-smartphone met groot hoofdscherm, uitgebreid coverscherm en sterke camera's.",
+  },
+
+  {
+    id: "samsung-galaxy-z-flip7-fe",
+    brand: "Samsung",
+    model: "Galaxy Z Flip7 FE",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLZB2tq8gtMSHORIaQBoPx1ysr6BJKwvUkwO2-CDl_IQ&s=10",
+    price: 999,
+    operatingSystem: "android",
+
+    performance: 8,
+    gaming: 8,
+    multitasking: 8,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256],
+    updates: 10,
+    weight: 187,
+    waterResistance: "IP48",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 8,
+      zoom: 6,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 9,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een toegankelijkere foldable met het kenmerkende Flip-ontwerp, 120Hz-display en een veelzijdig camerasysteem.",
+  },
+
+  {
+    id: "samsung-galaxy-z-fold6",
+    brand: "Samsung",
+    model: "Galaxy Z Fold6",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI4h1ueowSuwObchQ_NVj0Jmp-9kJp4_WLmUrZdrhXMA&s=10",
+    price: 1999,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 10,
+    weight: 239,
+    waterResistance: "IP48",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 9,
+      zoom: 9,
+      selfie: 8,
+    },
+
+    display: {
+      size: 7.6,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een krachtige foldable voor multitasking met twee schermen en een groot tabletachtig hoofdscherm.",
+  },
+
+  {
+    id: "samsung-galaxy-z-flip6",
+    brand: "Samsung",
+    model: "Galaxy Z Flip6",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZy6tYk4BOIk5i2ft_dbu-CfFmsU8uEPok-aqufwsufQ&s",
+    price: 999,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 10,
+    weight: 187,
+    waterResistance: "IP48",
+
+    camera: {
+      photo: 9,
+      night: 8,
+      video: 9,
+      zoom: 6,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compacte flip-smartphone met sterke prestaties, uitstekende hoofdcamera en een groot 120Hz-display.",
+  },
+
+  {
+    id: "samsung-galaxy-a57-5g",
+    brand: "Samsung",
+    model: "Galaxy A57 5G",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5v_GJhQJXeg26z5RFVidZQncF4uHzGUt5_JzvLybyPw&s=10",
+    price: 529,
+    operatingSystem: "android",
+
+    performance: 8,
+    gaming: 8,
+    multitasking: 8,
+    simplicity: 9,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: false,
+    storage: [128, 256],
+    updates: 10,
+    weight: 181,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 8,
+      zoom: 7,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 9,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een sterke middenklasser met 120Hz AMOLED-display, IP68-bescherming en uitgebreide AI-functies.",
+  },
+
+  {
+    id: "samsung-galaxy-a37-5g",
+    brand: "Samsung",
+    model: "Galaxy A37 5G",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqWq4vR4IXGzgBAQW3I4hzRv0g-1SmL1TDH_eNsCoPag&s=10",
+    price: 429,
+    operatingSystem: "android",
+
+    performance: 7,
+    gaming: 7,
+    multitasking: 8,
+    simplicity: 9,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: false,
+    storage: [128, 256],
+    updates: 10,
+    weight: 197,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 7,
+      video: 8,
+      zoom: 6,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 9,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een betaalbare 5G-smartphone met groot 120Hz AMOLED-display, IP68 en sterke batterijduur.",
+  },
+
+  {
+    id: "samsung-galaxy-a17-5g",
+    brand: "Samsung",
+    model: "Galaxy A17 5G",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMMAYglouhaVmsv8zpmVu3GSLC2BoM_qgNZaXFP9iE9A&s=10",
+    price: 299,
+    operatingSystem: "android",
+
+    performance: 6,
+    gaming: 6,
+    multitasking: 7,
+    simplicity: 9,
+    customisation: 10,
+    buildQuality: 8,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: false,
+    storage: [128, 256],
+    updates: 10,
+    weight: 192,
+    waterResistance: "IP54",
+
+    camera: {
+      photo: 7,
+      night: 6,
+      video: 7,
+      zoom: 5,
+      selfie: 7,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 8,
+      refreshRate: 90,
+      brightness: 8,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een betaalbare 5G Galaxy met groot AMOLED-display, goede batterij en lange softwareondersteuning.",
+  },
+
+  {
+    id: "samsung-galaxy-a17",
+    brand: "Samsung",
+    model: "Galaxy A17",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRt9ScNRwwDYd4GggPLz9MuG040mDhFmjJRbGPFCMWSw&s",
+    price: 229,
+    operatingSystem: "android",
+
+    performance: 6,
+    gaming: 5,
+    multitasking: 7,
+    simplicity: 9,
+    customisation: 10,
+    buildQuality: 8,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: false,
+    storage: [128, 256],
+    updates: 10,
+    weight: 192,
+    waterResistance: "IP54",
+
+    camera: {
+      photo: 7,
+      night: 6,
+      video: 7,
+      zoom: 5,
+      selfie: 7,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 8,
+      refreshRate: 90,
+      brightness: 8,
+    },
+
+    connectivity: {
+      fiveG: false,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een betaalbare Samsung-smartphone voor dagelijks gebruik met groot scherm en lange batterijduur.",
+  },
+
+  {
+    id: "samsung-galaxy-a26-5g",
+    brand: "Samsung",
+    model: "Galaxy A26 5G",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8s9CCTmIN3gAAygqjYtMWgeK2ixp3zKlqzuyR6cnzfA&s=10",
+    price: 299,
+    operatingSystem: "android",
+
+    performance: 7,
+    gaming: 7,
+    multitasking: 7,
+    simplicity: 9,
+    customisation: 10,
+    buildQuality: 8,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: false,
+    storage: [128, 256],
+    updates: 10,
+    weight: 197,
+    waterResistance: "IP67",
+
+    camera: {
+      photo: 8,
+      night: 7,
+      video: 8,
+      zoom: 6,
+      selfie: 7,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 9,
+      refreshRate: 120,
+      brightness: 8,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een betaalbare 5G-smartphone met 120Hz AMOLED-display, IP67-bescherming en goede allround prestaties.",
+  },
+
+  {
+    id: "samsung-galaxy-a16-5g",
+    brand: "Samsung",
+    model: "Galaxy A16 5G",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROnKL_aJxgBP9i6u5WcNPODyWaJ9x6UCcdqCMOgqRWmw&s=10",
+    price: 229,
+    operatingSystem: "android",
+
+    performance: 6,
+    gaming: 6,
+    multitasking: 7,
+    simplicity: 9,
+    customisation: 10,
+    buildQuality: 8,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: false,
+    storage: [128, 256],
+    updates: 9,
+    weight: 192,
+    waterResistance: "IP54",
+
+    camera: {
+      photo: 7,
+      night: 6,
+      video: 7,
+      zoom: 5,
+      selfie: 7,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 8,
+      refreshRate: 90,
+      brightness: 8,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een betaalbare 5G-smartphone met groot Super AMOLED-display, goede batterij en lange softwareondersteuning.",
+  },
+  {
+    id: "samsung-galaxy-a16-4g",
+    brand: "Samsung",
+    model: "Galaxy A16 4G",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR20W0wkWLQsMhJwNnxzOmDTPw5IgyBbZBknxt-7JYFpA&s=10",
+    price: 199,
+    operatingSystem: "android",
+
+    performance: 6,
+    gaming: 5,
+    multitasking: 7,
+    simplicity: 9,
+    customisation: 9,
+    buildQuality: 8,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: false,
+    storage: [128],
+    updates: 9,
+    weight: 200,
+    waterResistance: "IP54",
+
+    camera: {
+      photo: 7,
+      night: 6,
+      video: 7,
+      zoom: 5,
+      selfie: 7,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 8,
+      refreshRate: 90,
+      brightness: 8,
+    },
+
+    connectivity: {
+      fiveG: false,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een betaalbare Samsung met groot 6,7-inch Super AMOLED-display, 5000 mAh batterij en lange softwareondersteuning.",
+  },
+
+  {
+    id: "samsung-galaxy-a06",
+    brand: "Samsung",
+    model: "Galaxy A06",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-0ioaD4WyRyIZuMNtdif4MLcGzIaG7pUvnreIoM5Wg&s=10",
+    price: 0,
+    operatingSystem: "android",
+
+    performance: 5,
+    gaming: 4,
+    multitasking: 6,
+    simplicity: 9,
+    customisation: 8,
+    buildQuality: 7,
+    battery: 9,
+    charging: 7,
+    wirelessCharging: false,
+    storage: [64, 128],
+    updates: 7,
+    weight: 189,
+    waterResistance: "IP54",
+
+    camera: {
+      photo: 6,
+      night: 5,
+      video: 6,
+      zoom: 4,
+      selfie: 6,
+    },
+
+    display: {
+      size: 6.7,
+      quality: 6,
+      refreshRate: 60,
+      brightness: 7,
+    },
+
+    connectivity: {
+      fiveG: false,
+      nfc: false,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een eenvoudige budgetsmartphone voor basisgebruik, met een groot 6,7-inch scherm en 5000 mAh batterij.",
+  },
+];

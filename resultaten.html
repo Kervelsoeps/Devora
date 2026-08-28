@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bekijk de smartphone-matches die Devora voor jouw voorkeuren heeft gevonden."
+    />
+    <title>Jouw smartphone-matches | Devora</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="database.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body class="page page--results">
+    <a class="skip-link" href="#main-content">Ga naar de inhoud</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html" aria-label="Devora, naar de startpagina">
+          <span class="brand__mark" aria-hidden="true">D</span>
+          <span class="brand__name">Devora</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Hoofdnavigatie">
+          <a class="site-nav__link" href="index.html">Startpagina</a>
+          <a class="button button--small" href="vragenlijst.html">Vragenlijst opnieuw invullen</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="results-hero" aria-labelledby="results-title">
+        <div class="container">
+          <p class="eyebrow">Jouw persoonlijke selectie</p>
+          <h1 id="results-title">Dit zijn je beste smartphone-matches.</h1>
+          <p>
+            Devora vergelijkt jouw antwoorden met de beschikbare toestellen en legt uit waarom ze bij je passen.
+          </p>
+        </div>
+      </section>
+
+      <section class="section results-section" aria-labelledby="matches-title">
+        <div class="container">
+          <div class="section-heading section-heading--compact">
+            <p class="eyebrow">Resultaten</p>
+            <h2 id="matches-title">Jouw matches</h2>
+          </div>
+
+          <!--
+            script.js beheert de zichtbare status. De data-attributen en IDs hieronder zijn
+            stabiele aanknopingspunten voor laden, foutmeldingen, de beste match en de topmatches.
+          -->
+          <div
+            id="results-state"
+            class="results-state"
+            data-results-state="loading"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+          >
+            <div class="results-state__indicator" aria-hidden="true"></div>
+            <p data-results-message>We vergelijken je voorkeuren met de beschikbare smartphones…</p>
+            <a
+              id="retry-questionnaire"
+              class="button button--secondary"
+              href="vragenlijst.html"
+              data-action="retry-questionnaire"
+              hidden
+            >
+              Vragenlijst opnieuw invullen
+            </a>
+          </div>
+
+          <div id="results-content" class="results-content" data-results-content hidden>
+            <section class="best-match-section" aria-labelledby="best-match-title">
+              <div class="results-section__header">
+                <div>
+                  <p class="eyebrow">Beste match</p>
+                  <h2 id="best-match-title">De smartphone die het beste aansluit</h2>
+                </div>
+                <p class="results-section__hint">Gebaseerd op jouw antwoorden</p>
+              </div>
+
+              <article
+                id="best-match"
+                class="match-card match-card--featured"
+                data-best-match
+                aria-busy="true"
+              >
+                <p class="match-card__placeholder">Je beste match wordt geladen…</p>
+              </article>
+            </section>
+
+            <section class="match-list-section" aria-labelledby="other-matches-title">
+              <div class="results-section__header">
+                <div>
+                  <p class="eyebrow">Alternatieven</p>
+                  <h2 id="other-matches-title">Meer sterke matches</h2>
+                </div>
+                <p class="results-section__hint">Vergelijk tot vijf passende toestellen</p>
+              </div>
+
+              <div
+                id="match-list"
+                class="match-list"
+                data-match-list
+                aria-live="polite"
+                aria-label="Overige smartphone-matches"
+              >
+                <p class="match-card__placeholder">De overige matches worden geladen…</p>
+              </div>
+            </section>
+          </div>
+
+          <noscript>
+            <div class="results-state results-state--error" role="alert">
+              <p>Schakel JavaScript in om je persoonlijke smartphone-matches te bekijken.</p>
+              <a class="button button--secondary" href="vragenlijst.html">Naar de vragenlijst</a>
+            </div>
+          </noscript>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <a class="brand" href="index.html" aria-label="Devora, naar de startpagina">
+          <span class="brand__mark" aria-hidden="true">D</span>
+          <span class="brand__name">Devora</span>
+        </a>
+        <p>
+          <a class="text-link" href="vragenlijst.html">Vragenlijst opnieuw invullen</a><br />
+          <a href="LICENSE">© Devora · CC BY-NC-SA 4.0</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
