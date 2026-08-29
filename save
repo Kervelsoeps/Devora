@@ -1,0 +1,6 @@
+function save {
+    param([string]$message = "Update Devora")
+    git add .
+    git commit -m $message
+    git push
+}
