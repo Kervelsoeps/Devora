@@ -59,7 +59,7 @@ var smartphones = [
     model: "iPhone 17 Pro Max",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJXYu3DP3DUncZyrhiViK83Dc-sqk6DgZ_9j4OWi-vw&s=10",
-    price: 1479,
+    price: 1270,
     operatingSystem: "ios",
 
     performance: 10,
@@ -108,7 +108,7 @@ var smartphones = [
     model: "iPhone 17 Pro",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5GD9DkgmrPpa7AT9i75mvnz7KZsweqgUxx9wYBbymw&s=10",
-    price: 1329,
+    price: 1090,
     operatingSystem: "ios",
 
     performance: 10,
@@ -157,7 +157,7 @@ var smartphones = [
     model: "iPhone Air",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnCsQjsclWoMGOBOi7vbTFpV4DSnNgdcgKozKgcXKebA&s=10",
-    price: 1229,
+    price: 970,
     operatingSystem: "ios",
 
     performance: 10,
@@ -206,7 +206,7 @@ var smartphones = [
     model: "iPhone 17",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-baLOMJ82jx90tDwJSWSFBTxAfqRCC7THZiIlqbFGGg&s=10",
-    price: 969,
+    price: 890,
     operatingSystem: "ios",
 
     performance: 9,
@@ -255,7 +255,7 @@ var smartphones = [
     model: "iPhone 17e",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtpntsw9nVLZEr2nWQmdmrgIycn1zbBW6IplS7K_s_Ag&s=10",
-    price: 719,
+    price: 680,
     operatingSystem: "ios",
 
     performance: 9,
@@ -304,7 +304,7 @@ var smartphones = [
     model: "iPhone 16 Pro Max",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKImIgNDQVSN7ynI_fmZvnncLocRpQmSzN1TgpZpYvYg&s=10",
-    price: 1199,
+    price: 930,
     operatingSystem: "ios",
 
     performance: 10,
@@ -353,7 +353,7 @@ var smartphones = [
     model: "iPhone 16 Pro",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXWQiANgAN84_kanHRDI8HpKELxXbIZNMdvSuBNOOQAQ&s=10",
-    price: 1099,
+    price: 870,
     operatingSystem: "ios",
 
     performance: 10,
@@ -402,7 +402,7 @@ var smartphones = [
     model: "iPhone 16 Plus",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF_OdXzTENB8bN4bGRXKdWOXW_WQJDDDoOcDC0XIJUog&s=10",
-    price: 969,
+    price: 860,
     operatingSystem: "ios",
 
     performance: 9,
@@ -451,7 +451,7 @@ var smartphones = [
     model: "iPhone 16",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVoow2P5_okkqyr5JxfQy1aL1D8RVJniv_swP7vXBIbA&s=10",
-    price: 869,
+    price: 780,
     operatingSystem: "ios",
 
     performance: 9,
@@ -500,7 +500,7 @@ var smartphones = [
     model: "iPhone 15",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxnRN1qBzX_EHWz5bwYTJ7Vzwng-ETjb_WLoWsjt-fGQ&s=10",
-    price: 629,
+    price: 560,
     operatingSystem: "ios",
 
     performance: 8,
@@ -549,7 +549,7 @@ var smartphones = [
     model: "iPhone 15 Plus",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg-l1zAiGjC8dFV7FMFuTxs1l_NfNGOq--OPx2Qvluxw&s=10",
-    price: 719,
+    price: 500,
     operatingSystem: "ios",
 
     performance: 8,
@@ -598,7 +598,7 @@ var smartphones = [
     model: "iPhone 15 Pro",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5KsJutl3V8qYMrY5wE8B5Zq5OI_lQVla1_fwYPKos_A&s=10",
-    price: 999,
+    price: 700,
     operatingSystem: "ios",
 
     performance: 10,
@@ -647,7 +647,7 @@ var smartphones = [
     model: "iPhone 15 Pro Max",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS80bIx2lOpQys4SG5vuuj0C6VhJygwLLBfbBDnB-tqWg&s=10",
-    price: 1199,
+    price: 750,
     operatingSystem: "ios",
 
     performance: 10,
@@ -696,7 +696,7 @@ var smartphones = [
     model: "iPhone 14",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCAJASMfsWsXw9-VhJ__Q8NFlmG69lhJcNqxLKwtyoLg&s=10",
-    price: 599,
+    price: 350,
     operatingSystem: "ios",
 
     performance: 8,
@@ -795,7 +795,7 @@ var smartphones = [
     model: "Galaxy S26+",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ZBxPyeRt8BNnTs_C2qlWsfOjxYqXoLvbxWCa9UEeYA&s=10",
-    price: 1409,
+    price: 700,
     operatingSystem: "android",
 
     performance: 10,
@@ -845,7 +845,7 @@ var smartphones = [
     model: "Galaxy S26",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6Glnux_sGeZpFHA3DvJpZCpBuZwt7q8KT7tKaoTxOrQ&s=10",
-    price: 1199,
+    price: 890,
     operatingSystem: "android",
 
     performance: 10,
@@ -895,7 +895,7 @@ var smartphones = [
     model: "Galaxy S25 Ultra",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThiTUJeWfD79OOEseKEHwue0HnXQWtEGl7Ch2Cy3T1bQ&s=10",
-    price: 1449,
+    price: 999,
     operatingSystem: "android",
 
     performance: 10,
@@ -945,7 +945,7 @@ var smartphones = [
     model: "Galaxy S25+",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFr3ZQI0YT6P2NNq1CTg0M7DXD3vLmqBVtRqSQkVAuCA&s",
-    price: 1149,
+    price: 580,
     operatingSystem: "android",
 
     performance: 10,
@@ -995,7 +995,7 @@ var smartphones = [
     model: "Galaxy S25 Edge",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ073Gr0O6GdCflLS-8wRsMzm31h-g51KyQq4vTA1rIGA&s=10",
-    price: 1249,
+    price: 749,
     operatingSystem: "android",
 
     performance: 10,
@@ -1045,7 +1045,7 @@ var smartphones = [
     model: "Galaxy S25",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqhRF5_jHoMDS_qRdZBBLjG_qSXtV5As07xThrrgOxIw&s=10",
-    price: 899,
+    price: 549,
     operatingSystem: "android",
 
     performance: 10,
@@ -1095,7 +1095,7 @@ var smartphones = [
     model: "Galaxy S25 FE",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR69dMbeRKsu2Lo8Jkt3OPIcbpTh_cjtOZvs_NoXcNA7Q&s=10",
-    price: 749,
+    price: 529,
     operatingSystem: "android",
 
     performance: 9,
@@ -1145,7 +1145,7 @@ var smartphones = [
     model: "Galaxy S24 Ultra",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm95jMinZsJ7E2p3k_mOs_KAWNBLjk3iJikW-4AC-Nzg&s=10",
-    price: 1199,
+    price: 599,
     operatingSystem: "android",
 
     performance: 10,
@@ -1195,7 +1195,7 @@ var smartphones = [
     model: "Galaxy S24+",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlk4s8mweqzjGutnalPPO4vk1clw1kItk2T_cefXtdXQ&s=10",
-    price: 999,
+    price: 499,
     operatingSystem: "android",
 
     performance: 9,
@@ -1245,7 +1245,7 @@ var smartphones = [
     model: "Galaxy S24",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd2529cq-_Axvuc-ik5-rUUYko0ufRaQy0U3uojK8StA&s=10",
-    price: 899,
+    price: 549,
     operatingSystem: "android",
 
     performance: 9,
@@ -1295,7 +1295,7 @@ var smartphones = [
     model: "Galaxy S24 FE",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQha4-uo8lHcv6EAQaENFf3Cu1k5dbWRBtPM5Dz5m3jWw&s=10",
-    price: 749,
+    price: 565,
     operatingSystem: "android",
 
     performance: 8,
@@ -1345,7 +1345,7 @@ var smartphones = [
     model: "Galaxy S23",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxTAc1JQ6nZjV1jgIVHS8XOmSOOpFVSGPzoDICDXAfBA&s=10",
-    price: 649,
+    price: 385,
     operatingSystem: "android",
 
     performance: 8,
@@ -1395,7 +1395,7 @@ var smartphones = [
     model: "Galaxy S23 FE",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLLcXitxUd_Cf9aaXLcgm5xlDETY0-rhLjJh8EhbuE4g&s",
-    price: 699,
+    price: 415,
     operatingSystem: "android",
 
     performance: 8,
@@ -1445,7 +1445,7 @@ var smartphones = [
     model: "Galaxy Z Fold8",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_bc6kQR0hjomJCrD9hWdLz72ZiF9Ob1VyYJrDpH8gNA&s=10",
-    price: 1999,
+    price: 1449,
     operatingSystem: "android",
 
     performance: 10,
@@ -1495,7 +1495,7 @@ var smartphones = [
     model: "Galaxy Z Flip8",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHm1VwaoVOwAw8fBX77fu10mBa36Gi8L80_Md5B4A0hg&s=10",
-    price: 1199,
+    price: 999,
     operatingSystem: "android",
 
     performance: 10,
@@ -1545,7 +1545,7 @@ var smartphones = [
     model: "Galaxy Z Fold7",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTCSrD_fbKVwayRguLsZQT6vCW2eIJXzNCmZr_ERDyag&s=10",
-    price: 2299,
+    price: 1405,
     operatingSystem: "android",
 
     performance: 10,
@@ -1645,7 +1645,7 @@ var smartphones = [
     model: "Galaxy Z Flip7 FE",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLZB2tq8gtMSHORIaQBoPx1ysr6BJKwvUkwO2-CDl_IQ&s=10",
-    price: 999,
+    price: 649,
     operatingSystem: "android",
 
     performance: 8,
@@ -1695,7 +1695,7 @@ var smartphones = [
     model: "Galaxy Z Fold6",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI4h1ueowSuwObchQ_NVj0Jmp-9kJp4_WLmUrZdrhXMA&s=10",
-    price: 1999,
+    price: 1389,
     operatingSystem: "android",
 
     performance: 10,
@@ -1745,7 +1745,7 @@ var smartphones = [
     model: "Galaxy Z Flip6",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZy6tYk4BOIk5i2ft_dbu-CfFmsU8uEPok-aqufwsufQ&s",
-    price: 999,
+    price: 849,
     operatingSystem: "android",
 
     performance: 9,
@@ -1795,7 +1795,7 @@ var smartphones = [
     model: "Galaxy A57 5G",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5v_GJhQJXeg26z5RFVidZQncF4uHzGUt5_JzvLybyPw&s=10",
-    price: 529,
+    price: 379,
     operatingSystem: "android",
 
     performance: 8,
@@ -1845,7 +1845,7 @@ var smartphones = [
     model: "Galaxy A37 5G",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqWq4vR4IXGzgBAQW3I4hzRv0g-1SmL1TDH_eNsCoPag&s=10",
-    price: 429,
+    price: 251,
     operatingSystem: "android",
 
     performance: 7,
@@ -1895,7 +1895,7 @@ var smartphones = [
     model: "Galaxy A17 5G",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMMAYglouhaVmsv8zpmVu3GSLC2BoM_qgNZaXFP9iE9A&s=10",
-    price: 299,
+    price: 159,
     operatingSystem: "android",
 
     performance: 6,
@@ -1995,7 +1995,7 @@ var smartphones = [
     model: "Galaxy A26 5G",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8s9CCTmIN3gAAygqjYtMWgeK2ixp3zKlqzuyR6cnzfA&s=10",
-    price: 299,
+    price: 249,
     operatingSystem: "android",
 
     performance: 7,
@@ -2045,7 +2045,7 @@ var smartphones = [
     model: "Galaxy A16 5G",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROnKL_aJxgBP9i6u5WcNPODyWaJ9x6UCcdqCMOgqRWmw&s=10",
-    price: 229,
+    price: 259,
     operatingSystem: "android",
 
     performance: 6,
@@ -2094,7 +2094,7 @@ var smartphones = [
     model: "Galaxy A16 4G",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR20W0wkWLQsMhJwNnxzOmDTPw5IgyBbZBknxt-7JYFpA&s=10",
-    price: 199,
+    price: 139,
     operatingSystem: "android",
 
     performance: 6,
@@ -2144,7 +2144,7 @@ var smartphones = [
     model: "Galaxy A06",
     imageUrl:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-0ioaD4WyRyIZuMNtdif4MLcGzIaG7pUvnreIoM5Wg&s=10",
-    price: 0,
+    price: 180,
     operatingSystem: "android",
 
     performance: 5,
