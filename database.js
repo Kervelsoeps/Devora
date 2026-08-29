@@ -2187,4 +2187,493 @@ var smartphones = [
     description:
       "Een eenvoudige budgetsmartphone voor basisgebruik, met een groot 6,7-inch scherm en 5000 mAh batterij.",
   },
+  {
+    id: "google-pixel-10-pro-xl",
+    brand: "Google",
+    model: "Pixel 10 Pro XL",
+    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNCjpk19DmhMnQjdX_W7mQ79vCsrIW1aqoeRgtGG1aDQ&s",
+    price: 999,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 8,
+    multitasking: 9,
+    simplicity: 9,
+    customisation: 8,
+    buildQuality: 9,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 10,
+    weight: 232,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 10,
+      video: 9,
+      zoom: 9,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.8,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een premium Google-smartphone met een groot hoogwaardig scherm, sterke camera's, krachtige prestaties en langdurige softwareondersteuning.",
+  },
+
+  {
+    id: "google-pixel-10-pro",
+    brand: "Google",
+    model: "Pixel 10 Pro",
+    imageUrl: "https://media.s-bol.com/qBxZljAPGgY0/El6pN3k/550x640.jpg",
+    price: 1199,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 8,
+    multitasking: 9,
+    simplicity: 9,
+    customisation: 8,
+    buildQuality: 9,
+    battery: 8,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [128, 256, 512, 1024],
+    updates: 10,
+    weight: 207,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 10,
+      video: 9,
+      zoom: 9,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compacte premium Google-smartphone met uitstekende camera's, krachtige prestaties en een helder 120Hz-scherm.",
+  },
+
+  {
+    id: "google-pixel-10",
+    brand: "Google",
+    model: "Pixel 10",
+    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmcZCmaHnr1ojKqtovi_06jaEARqlK_C_mBzOKGTJBJw&s=10",
+    price: 699,
+    operatingSystem: "android",
+
+    performance: 8,
+    gaming: 7,
+    multitasking: 8,
+    simplicity: 9,
+    customisation: 8,
+    buildQuality: 8,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256],
+    updates: 10,
+    weight: 204,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 8,
+      zoom: 7,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 9,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een veelzijdige Google-smartphone met een sterke camera, vloeiende prestaties en een helder 120Hz-scherm.",
+  },
+
+  {
+    id: "google-pixel-10-pro-fold",
+    brand: "Google",
+    model: "Pixel 10 Pro Fold",
+    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSIrwOUfvvXCDzYWghq2TK29zif8AgUkfXuJ1CzOnWkA&s=10",
+    price: 1349,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 8,
+    multitasking: 10,
+    simplicity: 8,
+    customisation: 8,
+    buildQuality: 9,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 10,
+    weight: 258,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 8,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 8.0,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een premium vouwbare Google-smartphone met een groot intern scherm, sterke multitasking en geavanceerde camera's.",
+  },
+
+  {
+    id: "google-pixel-10a",
+    brand: "Google",
+    model: "Pixel 10a",
+    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHLvdgGySINHGP1EN2-WkgSXuikxfDkfBh5rowI6SAkw&s=10",
+    price: 599,
+    operatingSystem: "android",
+
+    performance: 7,
+    gaming: 6,
+    multitasking: 7,
+    simplicity: 9,
+    customisation: 8,
+    buildQuality: 8,
+    battery: 9,
+    charging: 7,
+    wirelessCharging: false,
+    storage: [128, 256],
+    updates: 10,
+    weight: 193,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 7,
+      zoom: 6,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 8,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een betaalbare Pixel-smartphone met een goede camera, lange softwareondersteuning en een uitstekende batterijduur.",
+  },
+
+  {
+    id: "google-pixel-9-pro-xl",
+    brand: "Google",
+    model: "Pixel 9 Pro XL",
+    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpZyf7xCsT6rRFTK2VwgDpsdJKLwKmVvwmwKrugyUBMw&s",
+    price: 749,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 8,
+    multitasking: 9,
+    simplicity: 9,
+    customisation: 8,
+    buildQuality: 9,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256, 512, 1024],
+    updates: 10,
+    weight: 221,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 10,
+      video: 9,
+      zoom: 9,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.8,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een grote premium Pixel met een uitstekend scherm, geavanceerde camera's en krachtige prestaties.",
+  },
+
+  {
+    id: "google-pixel-9-pro",
+    brand: "Google",
+    model: "Pixel 9 Pro",
+    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRos_-gN82P4eFqmU5lThzvLLhbmVX1P4A-LjZwkKhupg&s",
+    price: 899,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 8,
+    multitasking: 9,
+    simplicity: 9,
+    customisation: 8,
+    buildQuality: 9,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256, 512, 1024],
+    updates: 10,
+    weight: 199,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 10,
+      video: 9,
+      zoom: 9,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compacte premium Pixel met uitstekende fotografie, een helder 120Hz-scherm en langdurige softwareondersteuning.",
+  },
+
+  {
+    id: "google-pixel-9",
+    brand: "Google",
+    model: "Pixel 9",
+    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWL5zMg7lV9oXADjcoI0htFz-8ZcJ8Ypjjct9qxBQNw&s=10",
+    price: 549,
+    operatingSystem: "android",
+
+    performance: 8,
+    gaming: 7,
+    multitasking: 8,
+    simplicity: 9,
+    customisation: 8,
+    buildQuality: 8,
+    battery: 8,
+    charging: 8,
+    wirelessCharging: true,
+    storage: [128, 256],
+    updates: 10,
+    weight: 198,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 8,
+      zoom: 6,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 9,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een krachtige Pixel voor dagelijks gebruik met een uitstekend scherm, sterke camera en lange softwareondersteuning.",
+  },
+
+  {
+    id: "google-pixel-9a",
+    brand: "Google",
+    model: "Pixel 9a",
+    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD1knK2mf_7EnJffdgFKRll5b_VlGI8LP4hWY9moltFA&s=10",
+    price: 499,
+    operatingSystem: "android",
+
+    performance: 7,
+    gaming: 6,
+    multitasking: 7,
+    simplicity: 9,
+    customisation: 8,
+    buildQuality: 8,
+    battery: 9,
+    charging: 7,
+    wirelessCharging: true,
+    storage: [128, 256],
+    updates: 10,
+    weight: 185,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 7,
+      zoom: 5,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 8,
+      refreshRate: 120,
+      brightness: 9,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een betaalbare Pixel met een goede camera, lange batterijduur en langdurige softwareondersteuning.",
+  },
+
+  {
+    id: "google-pixel-8a",
+    brand: "Google",
+    model: "Pixel 8a",
+    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2vn1hJD2Y2zuAsuvBWdpqEMX9k9mU9yfNMX6VCgUBVA&s",
+    price: 399,
+    operatingSystem: "android",
+
+    performance: 7,
+    gaming: 6,
+    multitasking: 7,
+    simplicity: 9,
+    customisation: 8,
+    buildQuality: 8,
+    battery: 8,
+    charging: 7,
+    wirelessCharging: true,
+    storage: [128, 256],
+    updates: 10,
+    weight: 188,
+    waterResistance: "IP67",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 7,
+      zoom: 5,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.1,
+      quality: 8,
+      refreshRate: 120,
+      brightness: 8,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compacte en betaalbare Pixel met een goede camera, vloeiend scherm en langdurige softwareondersteuning.",
+  },
 ];
