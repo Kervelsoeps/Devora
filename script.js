@@ -544,6 +544,17 @@
       ],
     },
     {
+      id: "brandPreferences",
+      category: "Merk",
+      title: "Heb je een voorkeur voor een merk?",
+      description:
+        "Kies geen voorkeur, of selecteer één of meerdere merken die je graag overweegt.",
+      type: "checkbox",
+      required: true,
+      exclusiveValue: "noPreference",
+      optionsFromDatabase: true,
+    },
+    {
       id: "operatingSystem",
       category: "Software",
       title: "Heb je een voorkeur voor een besturingssysteem?",
@@ -840,6 +851,50 @@
     return value !== undefined && value !== null && String(value).trim() !== "";
   }
 
+  function availableBrandOptions() {
+    var brands = {};
+    var phoneList =
+      typeof smartphones !== "undefined" && Array.isArray(smartphones)
+        ? smartphones
+        : [];
+
+    phoneList.forEach(function (phone) {
+      var brand =
+        phone && typeof phone.brand === "string" ? phone.brand.trim() : "";
+      if (brand) {
+        brands[brand.toLocaleLowerCase()] = brand;
+      }
+    });
+
+    return [
+      {
+        value: "noPreference",
+        label: "Geen voorkeur",
+        description: "Alle merken mogen worden meegenomen in mijn advies.",
+      },
+    ].concat(
+      Object.keys(brands)
+        .map(function (key) {
+          return brands[key];
+        })
+        .sort(function (left, right) {
+          return left.localeCompare(right, "nl-BE");
+        })
+        .map(function (brand) {
+          return {
+            value: brand,
+            label: brand,
+          };
+        }),
+    );
+  }
+
+  function questionOptions(question) {
+    return question.optionsFromDatabase
+      ? availableBrandOptions()
+      : question.options || [];
+  }
+
   function getStoredAnswers() {
     try {
       var saved = window.localStorage.getItem(STORAGE_KEY);
@@ -1062,7 +1117,7 @@
       inputs.className = "question-inputs";
 
       if (question.type === "radio" || question.type === "checkbox") {
-        question.options.forEach(function (option, optionIndex) {
+        questionOptions(question).forEach(function (option, optionIndex) {
           inputs.appendChild(
             createOption(question, option, optionIndex, selected),
           );
@@ -1134,7 +1189,7 @@
         placeholder.selected = !hasAnswer(selected);
         select.appendChild(placeholder);
 
-        question.options.forEach(function (option) {
+        questionOptions(question).forEach(function (option) {
           var selectOption = document.createElement("option");
           selectOption.value = option.value;
           selectOption.textContent = option.label;
@@ -1306,6 +1361,31 @@
     return os.toLowerCase() === preference ? 10 : 0;
   }
 
+  function preferredBrands(answers) {
+    return answerList(answers, "brandPreferences").filter(function (brand) {
+      return brand !== "noPreference" && typeof brand === "string";
+    });
+  }
+
+  function brandPreferenceScore(phone, answers) {
+    var preferences = preferredBrands(answers);
+    if (!preferences.length) {
+      return 5;
+    }
+
+    var brand =
+      phone && typeof phone.brand === "string" ? phone.brand.trim() : "";
+    if (!brand) {
+      return 5;
+    }
+
+    return preferences.some(function (preference) {
+      return preference.trim().toLocaleLowerCase() === brand.toLocaleLowerCase();
+    })
+      ? 10
+      : 0;
+  }
+
   function gamingNeed(answers) {
     var mapping = {
       none: 1,
@@ -1405,6 +1485,7 @@
    */
   function matchPhone(phone, answers) {
     var uses = answerList(answers, "primaryUses");
+    var brandPreferences = preferredBrands(answers);
     var intensity = answerNumber(answers, "dailyIntensity", 3);
     var performanceImportance = answerNumber(answers, "performancePriority", 3);
     var multitaskingImportance = answerNumber(answers, "multitasking", 3);
@@ -1596,6 +1677,12 @@
     var flexibility = clamp(asNumber(answers.budgetFlexibility, 3), 1, 5);
 
     var components = [
+      createComponent(
+        "merk",
+        brandPreferenceScore(phone, answers),
+        brandPreferences.length ? 10 : 0,
+        "Het toestel komt van een merk dat je verkiest.",
+      ),
       createComponent(
         "budget",
         budgetScore(phone, answers),
