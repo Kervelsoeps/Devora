@@ -2191,7 +2191,8 @@ var smartphones = [
     id: "google-pixel-10-pro-xl",
     brand: "Google",
     model: "Pixel 10 Pro XL",
-    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNCjpk19DmhMnQjdX_W7mQ79vCsrIW1aqoeRgtGG1aDQ&s",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNCjpk19DmhMnQjdX_W7mQ79vCsrIW1aqoeRgtGG1aDQ&s",
     price: 999,
     operatingSystem: "android",
 
@@ -2289,7 +2290,8 @@ var smartphones = [
     id: "google-pixel-10",
     brand: "Google",
     model: "Pixel 10",
-    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmcZCmaHnr1ojKqtovi_06jaEARqlK_C_mBzOKGTJBJw&s=10",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmcZCmaHnr1ojKqtovi_06jaEARqlK_C_mBzOKGTJBJw&s=10",
     price: 699,
     operatingSystem: "android",
 
@@ -2338,7 +2340,8 @@ var smartphones = [
     id: "google-pixel-10-pro-fold",
     brand: "Google",
     model: "Pixel 10 Pro Fold",
-    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSIrwOUfvvXCDzYWghq2TK29zif8AgUkfXuJ1CzOnWkA&s=10",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSIrwOUfvvXCDzYWghq2TK29zif8AgUkfXuJ1CzOnWkA&s=10",
     price: 1349,
     operatingSystem: "android",
 
@@ -2387,7 +2390,8 @@ var smartphones = [
     id: "google-pixel-10a",
     brand: "Google",
     model: "Pixel 10a",
-    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHLvdgGySINHGP1EN2-WkgSXuikxfDkfBh5rowI6SAkw&s=10",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHLvdgGySINHGP1EN2-WkgSXuikxfDkfBh5rowI6SAkw&s=10",
     price: 599,
     operatingSystem: "android",
 
@@ -2436,7 +2440,8 @@ var smartphones = [
     id: "google-pixel-9-pro-xl",
     brand: "Google",
     model: "Pixel 9 Pro XL",
-    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpZyf7xCsT6rRFTK2VwgDpsdJKLwKmVvwmwKrugyUBMw&s",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpZyf7xCsT6rRFTK2VwgDpsdJKLwKmVvwmwKrugyUBMw&s",
     price: 749,
     operatingSystem: "android",
 
@@ -2485,7 +2490,8 @@ var smartphones = [
     id: "google-pixel-9-pro",
     brand: "Google",
     model: "Pixel 9 Pro",
-    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRos_-gN82P4eFqmU5lThzvLLhbmVX1P4A-LjZwkKhupg&s",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRos_-gN82P4eFqmU5lThzvLLhbmVX1P4A-LjZwkKhupg&s",
     price: 899,
     operatingSystem: "android",
 
@@ -2534,7 +2540,8 @@ var smartphones = [
     id: "google-pixel-9",
     brand: "Google",
     model: "Pixel 9",
-    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWL5zMg7lV9oXADjcoI0htFz-8ZcJ8Ypjjct9qxBQNw&s=10",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWL5zMg7lV9oXADjcoI0htFz-8ZcJ8Ypjjct9qxBQNw&s=10",
     price: 549,
     operatingSystem: "android",
 
@@ -2583,7 +2590,8 @@ var smartphones = [
     id: "google-pixel-9a",
     brand: "Google",
     model: "Pixel 9a",
-    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD1knK2mf_7EnJffdgFKRll5b_VlGI8LP4hWY9moltFA&s=10",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD1knK2mf_7EnJffdgFKRll5b_VlGI8LP4hWY9moltFA&s=10",
     price: 499,
     operatingSystem: "android",
 
@@ -2632,7 +2640,8 @@ var smartphones = [
     id: "google-pixel-8a",
     brand: "Google",
     model: "Pixel 8a",
-    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2vn1hJD2Y2zuAsuvBWdpqEMX9k9mU9yfNMX6VCgUBVA&s",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2vn1hJD2Y2zuAsuvBWdpqEMX9k9mU9yfNMX6VCgUBVA&s",
     price: 399,
     operatingSystem: "android",
 
@@ -2675,5 +2684,554 @@ var smartphones = [
 
     description:
       "Een compacte en betaalbare Pixel met een goede camera, vloeiend scherm en langdurige softwareondersteuning.",
+  },
+  {
+    id: "xiaomi-17-ultra",
+    brand: "Xiaomi",
+    model: "17 Ultra",
+    imageUrl:
+      "https://tse2.mm.bing.net/th?id=OIF.MXYgUqRuaXhyvx7%2bY5VZ0Q&r=0&pid=Api&h=220&P=0",
+    price: 1299,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 9,
+    charging: 10,
+    wirelessCharging: true,
+    storage: [512, 1024],
+    updates: 9,
+    weight: 219,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 10,
+      video: 9,
+      zoom: 10,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.9,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Xiaomi's ultieme flagship met extreme prestaties, een zeer uitgebreid camerasysteem en een groot helder OLED-scherm.",
+  },
+
+  {
+    id: "xiaomi-17-pro",
+    brand: "Xiaomi",
+    model: "17 Pro",
+    imageUrl:
+      "https://tse1.mm.bing.net/th/id/OIP.UaCaqREIXbOOu2qeo03wXAAAAA?r=0&pid=Api&h=220&P=0",
+    price: 729,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 9,
+    charging: 10,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 9,
+    weight: 215,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 9,
+      video: 9,
+      zoom: 9,
+      selfie: 9,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een premium Xiaomi Pro-flagship met zeer hoge prestaties, een uitstekend display en een veelzijdig camerasysteem.",
+  },
+
+  {
+    id: "xiaomi-17",
+    brand: "Xiaomi",
+    model: "17",
+    imageUrl:
+      "https://tse3.mm.bing.net/th/id/OIP.L_m_-SH9uIjAebD9tISFhgHaHa?r=0&pid=Api&h=220&P=0",
+    price: 849,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 9,
+    weight: 191,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 9,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.3,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compacte flagship met Snapdragon 8 Elite Gen 5, een helder 120Hz OLED-scherm en sterke allround prestaties.",
+  },
+
+  {
+    id: "xiaomi-15-ultra",
+    brand: "Xiaomi",
+    model: "15 Ultra",
+    imageUrl:
+      "https://tse4.mm.bing.net/th/id/OIP.Qh2_RvlTfsf9t_nIsb_9ewHaHa?r=0&pid=Api&h=220&P=0",
+    price: 999,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 10,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 9,
+    charging: 10,
+    wirelessCharging: true,
+    storage: [512, 1024],
+    updates: 9,
+    weight: 229,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 10,
+      video: 9,
+      zoom: 10,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.73,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een high-end cameraflagship met Leica-camera's, krachtige Snapdragon-prestaties en een zeer hoogwaardig WQHD+ AMOLED-display.",
+  },
+
+  {
+    id: "xiaomi-15",
+    brand: "Xiaomi",
+    model: "15",
+    imageUrl:
+      "https://tse4.mm.bing.net/th/id/OIP.dgUPCsjF0K2XScCa53YSEgHaIn?r=0&pid=Api&h=220&P=0",
+    price: 789,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 9,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 9,
+    weight: 191,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 9,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.36,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compacte flagship met Snapdragon 8 Elite, een uitstekend 120Hz AMOLED-scherm en sterke Leica-camera's.",
+  },
+
+  {
+    id: "xiaomi-15t-pro",
+    brand: "Xiaomi",
+    model: "15T Pro",
+    imageUrl:
+      "https://tse1.mm.bing.net/th/id/OIP.JwJgT9pIflPVoaK_uhzm3gHaHa?r=0&pid=Api&h=220&P=0",
+    price: 499,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 10,
+    charging: 9,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 9,
+    weight: 210,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 9,
+      zoom: 10,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.83,
+      quality: 9,
+      refreshRate: 144,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een krachtige T Pro met Dimensity 9400+, 144Hz AMOLED, Leica 5x telefoto en 90W bedraad plus 50W draadloos laden.",
+  },
+
+  {
+    id: "xiaomi-15t",
+    brand: "Xiaomi",
+    model: "15T",
+    imageUrl:
+      "https://tse2.mm.bing.net/th/id/OIP.ZoqKih_nZYurzFkJiAbKKwHaHa?r=0&pid=Api&h=220&P=0",
+    price: 499,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 8,
+    multitasking: 9,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 8,
+    battery: 10,
+    charging: 8,
+    wirelessCharging: false,
+    storage: [256, 512],
+    updates: 9,
+    weight: 194,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 8,
+      zoom: 7,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.83,
+      quality: 9,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een grote en krachtige smartphone met Dimensity 8400-Ultra, 120Hz AMOLED-display en een grote 5500mAh-batterij.",
+  },
+
+  {
+    id: "xiaomi-14t-pro",
+    brand: "Xiaomi",
+    model: "14T Pro",
+    imageUrl:
+      "https://tse2.mm.bing.net/th?id=OIF.Ca7Eree32mvo4XOeeA%2fl0g&r=0&pid=Api&h=220&P=0",
+    price: 649,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 8,
+    charging: 10,
+    wirelessCharging: true,
+    storage: [256, 512, 1024],
+    updates: 8,
+    weight: 209,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 9,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.67,
+      quality: 9,
+      refreshRate: 144,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een krachtige T Pro met Dimensity 9300+, Leica-camera's, 144Hz AMOLED en extreem snel 120W opladen.",
+  },
+
+  {
+    id: "xiaomi-14t",
+    brand: "Xiaomi",
+    model: "14T",
+    imageUrl:
+      "https://tse1.mm.bing.net/th/id/OIF.CB9nytvE3udKu53KsvtB3w?r=0&pid=Api&h=220&P=0",
+    price: 339,
+    operatingSystem: "android",
+
+    performance: 8,
+    gaming: 8,
+    multitasking: 8,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 8,
+    battery: 9,
+    charging: 8,
+    wirelessCharging: false,
+    storage: [256, 512],
+    updates: 8,
+    weight: 195,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 8,
+      night: 8,
+      video: 8,
+      zoom: 7,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.67,
+      quality: 9,
+      refreshRate: 144,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een sterke middenklasse-smartphone met 144Hz AMOLED-display, Dimensity 8300-Ultra en een veelzijdig camerasysteem.",
+  },
+
+  {
+    id: "xiaomi-14-ultra",
+    brand: "Xiaomi",
+    model: "14 Ultra",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJfCt4kcq9tN3MxcATsUkQtJZATbC-fCF9LLEkHrW9ag&s=10",
+    price: 749,
+    operatingSystem: "android",
+
+    performance: 10,
+    gaming: 9,
+    multitasking: 10,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 10,
+    battery: 8,
+    charging: 10,
+    wirelessCharging: true,
+    storage: [512],
+    updates: 8,
+    weight: 219.8,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 10,
+      night: 10,
+      video: 10,
+      zoom: 9,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.73,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een cameragerichte Ultra-flagship met Leica-optiek, zeer sterke prestaties en een hoogwaardig 120Hz WQHD+ AMOLED-display.",
+  },
+
+  {
+    id: "xiaomi-14",
+    brand: "Xiaomi",
+    model: "14",
+    imageUrl:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWWFnRJVlXS6YOwGRasvU4eKNgmxW0JJrMVpZiz7WvQw&s=10",
+    price: 369,
+    operatingSystem: "android",
+
+    performance: 9,
+    gaming: 9,
+    multitasking: 9,
+    simplicity: 7,
+    customisation: 10,
+    buildQuality: 9,
+    battery: 8,
+    charging: 10,
+    wirelessCharging: true,
+    storage: [256, 512],
+    updates: 8,
+    weight: 193,
+    waterResistance: "IP68",
+
+    camera: {
+      photo: 9,
+      night: 9,
+      video: 9,
+      zoom: 8,
+      selfie: 8,
+    },
+
+    display: {
+      size: 6.36,
+      quality: 10,
+      refreshRate: 120,
+      brightness: 10,
+    },
+
+    connectivity: {
+      fiveG: true,
+      nfc: true,
+      usbC: true,
+      wifi: true,
+      bluetooth: true,
+    },
+
+    description:
+      "Een compacte flagship met Snapdragon 8 Gen 3, een 1-120Hz LTPO AMOLED-display en Leica-camera's.",
   },
 ];
