@@ -2293,8 +2293,77 @@
     });
   }
 
+  function initialiseHeroImageSlider() {
+    var slider = document.querySelector(".hero-image-slider");
+    if (!slider) {
+      return;
+    }
+
+    var imageElement = slider.querySelector(".hero-image-slider__image");
+    if (!imageElement) {
+      return;
+    }
+
+    var phoneImages =
+      typeof smartphones !== "undefined" && Array.isArray(smartphones)
+        ? smartphones
+            .filter(function (phone) {
+              return (
+                phone &&
+                typeof phone.imageUrl === "string" &&
+                phone.imageUrl.trim()
+              );
+            })
+            .map(function (phone) {
+              return {
+                src: phone.imageUrl.trim(),
+                alt:
+                  (phone.brand || "Smartphone") +
+                  " " +
+                  (phone.model || "model"),
+              };
+            })
+        : [];
+
+    if (!phoneImages.length) {
+      return;
+    }
+
+    var activeIndex = 0;
+    var intervalMs = 10000;
+
+    function getRandomIndex(currentIndex) {
+      if (phoneImages.length <= 1) {
+        return 0;
+      }
+
+      var nextIndex = Math.floor(Math.random() * phoneImages.length);
+      while (nextIndex === currentIndex) {
+        nextIndex = Math.floor(Math.random() * phoneImages.length);
+      }
+      return nextIndex;
+    }
+
+    function updateImage(index) {
+      imageElement.classList.remove("is-active");
+      setTimeout(function () {
+        imageElement.src = phoneImages[index].src;
+        imageElement.alt = phoneImages[index].alt;
+        imageElement.classList.add("is-active");
+      }, 180);
+    }
+
+    updateImage(activeIndex);
+
+    setInterval(function () {
+      activeIndex = getRandomIndex(activeIndex);
+      updateImage(activeIndex);
+    }, intervalMs);
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     initialiseHomeActions();
+    initialiseHeroImageSlider();
     if (byId("quiz-form")) {
       renderQuestionnaire();
     }
