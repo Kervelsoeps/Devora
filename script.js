@@ -1380,7 +1380,9 @@
     }
 
     return preferences.some(function (preference) {
-      return preference.trim().toLocaleLowerCase() === brand.toLocaleLowerCase();
+      return (
+        preference.trim().toLocaleLowerCase() === brand.toLocaleLowerCase()
+      );
     })
       ? 10
       : 0;
@@ -2028,7 +2030,7 @@
       '<span id="' +
       priceTooltipId +
       '" class="price-notice__tooltip" role="tooltip">' +
-      '<strong>Prijzen zijn een indicatie.</strong> Ze kunnen afwijken per winkel, uitvoering of moment. Controleer de prijs daarom altijd nog even zelf.' +
+      "<strong>Prijzen zijn een indicatie.</strong> Ze kunnen afwijken per winkel, uitvoering of moment. Controleer de prijs daarom altijd nog even zelf." +
       "</span>" +
       "</span>" +
       "</div>" +
@@ -2191,50 +2193,85 @@
       brands[brand].push(phone);
     });
 
-    directory.innerHTML = Object.keys(brands)
-      .sort(function (left, right) {
-        return left.localeCompare(right, "nl");
-      })
-      .map(function (brand) {
-        var models = brands[brand].sort(function (left, right) {
-          return phoneName(left).localeCompare(phoneName(right), "nl");
-        });
-        var modelLabel = models.length === 1 ? "model" : "modellen";
-        var modelsMarkup = models
-          .map(function (phone) {
-            var model =
-              typeof phone.model === "string" && phone.model.trim()
-                ? phone.model.trim()
-                : phoneName(phone);
-            return (
-              '<li class="phone-model-list__item"><span aria-hidden="true"></span>' +
-              escapeHtml(model) +
-              "</li>"
-            );
-          })
-          .join("");
+    directory.innerHTML =
+      '<div class="phone-directory__slider">' +
+      '<div class="phone-directory__controls">' +
+      '<button class="phone-directory__arrow phone-directory__arrow--prev" type="button" aria-label="Vorige merken">←</button>' +
+      '<button class="phone-directory__arrow phone-directory__arrow--next" type="button" aria-label="Volgende merken">→</button>' +
+      "</div>" +
+      '<div class="phone-directory__track" aria-label="Modellen per merk in een horizontale lijst">' +
+      Object.keys(brands)
+        .sort(function (left, right) {
+          return left.localeCompare(right, "nl");
+        })
+        .map(function (brand) {
+          var models = brands[brand].sort(function (left, right) {
+            return phoneName(left).localeCompare(phoneName(right), "nl");
+          });
+          var modelLabel = models.length === 1 ? "model" : "modellen";
+          var modelsMarkup = models
+            .map(function (phone) {
+              var model =
+                typeof phone.model === "string" && phone.model.trim()
+                  ? phone.model.trim()
+                  : phoneName(phone);
+              return (
+                '<li class="phone-model-list__item"><span aria-hidden="true"></span>' +
+                escapeHtml(model) +
+                "</li>"
+              );
+            })
+            .join("");
 
-        return (
-          '<section class="phone-brand" aria-label="' +
-          escapeHtml(brand) +
-          ' modellen">' +
-          '<div class="phone-brand__header">' +
-          "<h3>" +
-          escapeHtml(brand) +
-          "</h3>" +
-          '<span class="phone-brand__count">' +
-          models.length +
-          " " +
-          modelLabel +
-          "</span>" +
-          "</div>" +
-          '<ul class="phone-model-list">' +
-          modelsMarkup +
-          "</ul>" +
-          "</section>"
-        );
-      })
-      .join("");
+          return (
+            '<section class="phone-brand" aria-label="' +
+            escapeHtml(brand) +
+            ' modellen">' +
+            '<div class="phone-brand__header">' +
+            '<div class="phone-brand__meta">' +
+            "<h3>" +
+            escapeHtml(brand) +
+            "</h3>" +
+            '<span class="phone-brand__count">' +
+            models.length +
+            " " +
+            modelLabel +
+            "</span>" +
+            "</div>" +
+            "</div>" +
+            '<ul class="phone-model-list">' +
+            modelsMarkup +
+            "</ul>" +
+            "</section>"
+          );
+        })
+        .join("") +
+      "</div>" +
+      "</div>";
+
+    var arrowButtons = directory.querySelectorAll(".phone-directory__arrow");
+    var track = directory.querySelector(".phone-directory__track");
+
+    if (track) {
+      arrowButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          var direction = button.classList.contains(
+            "phone-directory__arrow--next",
+          )
+            ? 1
+            : -1;
+          var cardWidth = track.querySelector(".phone-brand")
+            ? track.querySelector(".phone-brand").getBoundingClientRect()
+                .width + 16
+            : 240;
+
+          track.scrollBy({
+            left: direction * cardWidth,
+            behavior: "smooth",
+          });
+        });
+      });
+    }
   }
 
   function initialiseHomeActions() {
